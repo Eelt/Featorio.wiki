@@ -88,3 +88,15 @@ Path: `./.minecraft/config/featorio/modify/desert_well_modification.json`
   "generation_step": "surface_structures"
 }
 ```
+# Removeals
+## Remove Ice Spike placements
+
+Path: `./.minecraft/config/featorio/removals/ice_spikes_removal.json`
+
+### JSON:
+```
+{
+  "removal_type": "placement",
+  "feature_to_remove": "minecraft:ice_spike"
+}
+```
